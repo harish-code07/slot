@@ -24,7 +24,7 @@ Add your timetable using ```<td>``` tag.
 Execute the program using runserver command.
 
 ## PROGRAM
-'''
+```
 <!DOCTYPE html>
 <html> 
 <head>
@@ -129,7 +129,7 @@ Execute the program using runserver command.
          </table>   
     </body>
 </html>
-'''
+```
 
 ## OUTPUT
 <img width="1920" height="1080" alt="Screenshot (152)" src="https://github.com/user-attachments/assets/a198ab55-94d1-4bad-9151-a80796c5aafd" />
